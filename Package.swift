@@ -10,7 +10,7 @@ let package = Package(
                  targets: ["PassyBLEBadgeDependencies"])
     ],
     dependencies: [
-        .package(url: "https://github.com/PassySRL/PassyCorePackage.git", exact: "1.0.38")
+        .package(url: "https://github.com/PassySRL/PassyCorePackage.git", exact: "1.0.56")
     ],
     targets: [
         .target(name: "PassyBLEBadgeDependencies",
@@ -18,6 +18,6 @@ let package = Package(
                                .product(name: "PassyCore",
                                         package: "PassyCorePackage")]),
         .binaryTarget(name: "PassyBLEBadge",
-                      url: "https://github.com/PassySRL/PassyBLEBadgePackage/releases/download/0.0.3/PassyBLEBadge-0.0.3.xcframework.zip", checksum: "e7a25bcc264e89a1d38a1b8e02716adab05f38760ab6a67740ff05cb189f7776")
+                      url: "https://github.com/PassySRL/PassyBLEBadgePackage/releases/download/1.0.2/PassyBLEBadge-1.0.2.xcframework.zip", checksum: "8ff7cbc67bdbaf2a3b24eeb4cbb880615526bda330b0b80bf0e5a236de8e6a56")
     ]
 )
